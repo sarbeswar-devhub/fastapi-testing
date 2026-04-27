@@ -56,7 +56,7 @@ async def profile_photo(file: UploadFile = File(...)):
     if size > 2000000:
         raise HTTPException(status_code=status.HTTP_406_NOT_ACCEPTABLE, detail=f"Size is too large, limit 2MB!")
     
-    new_filename =  f"{datetime.now().strftime("%Y%m%d%H%M%S")}{random.randint(1, 1000000)}{extension}"
+    new_filename =  f"{datetime.now().strftime('%Y%m%d%H%M%S')}{random.randint(1, 1000000)}{extension}"
 
     dir_path = "uploads"
 
